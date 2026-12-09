@@ -1,0 +1,85 @@
+body{
+    background-color: whitesmoke;
+}
+.bodyIndex{
+    background-color: whitesmoke;
+    margin: 0.5%;
+}
+.informacao{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 6%;
+}
+.folhaGeralC {
+  text-align: center;
+  margin-left: 36%;
+  margin-top: 5%;
+  width: 410px;
+  height: 420px;
+  border-radius: 16px;
+  padding-top: 0.5%;
+  padding-left: 3%;
+  background-color: rgb(201, 201, 201);
+}
+.folhaGeralC input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px;
+    border-color: black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.folhaGeralC select {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px;
+    border-color: black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.folhaGeralV {
+  text-align: center;
+  margin-left: 36%;
+  margin-top: 5%;
+  width: 410px;
+  height: 455px;
+  border-radius: 16px;
+  padding-top: 0.5%;
+  padding-left: 3%;
+  background-color: rgb(201, 201, 201);
+}
+.folhaGeralV input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px;
+    border-color: black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.folhaGeralV select {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px;
+    border-color: black;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.folhaGeralR {
+  text-align: center;
+  margin-left: 36%;
+  margin-top: 8%;
+  padding-top: 1%;
+  width: 410px;
+  height: 260px;
+  border-radius: 16px;
+  background-color: rgba(128, 128, 128, 0.466);
+}
